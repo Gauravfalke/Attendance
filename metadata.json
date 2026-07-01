@@ -1,0 +1,8 @@
+{
+  "name": "Employee Attendance Portal",
+  "description": "An online company employee attendance system featuring secure credentials login, dynamic clock-in/out logging with date inputs, employee attendance histories, and an administrative approval dashboard with detailed analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
